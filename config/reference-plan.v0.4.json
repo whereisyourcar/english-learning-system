@@ -1,0 +1,241 @@
+{
+  "schema_version": "0.1-draft",
+  "plan_version": "0.4",
+  "kind": "reference_plan",
+  "created_date": "2026-11-29",
+  "status": "pending_baseline",
+  "exam_type": "IELTS General Training",
+  "target_month": "2027-06",
+  "target_bands": {
+    "listening": 8.0,
+    "reading": 7.0,
+    "writing": 7.0,
+    "speaking": 7.0
+  },
+  "baseline": {
+    "listening": null,
+    "reading": null,
+    "writing": null,
+    "speaking": null,
+    "vocabulary": null
+  },
+  "weekly_budget_minutes": {
+    "min": 540,
+    "reference": 600,
+    "max": 660
+  },
+  "schedule": [
+    {
+      "day": "周一",
+      "total_minutes": 60,
+      "blocks": [
+        {
+          "primary_skill": "vocabulary_grammar",
+          "minutes": 15,
+          "task": "词汇与语法提取"
+        },
+        {
+          "primary_skill": "speaking",
+          "minutes": 40,
+          "task": "口语"
+        },
+        {
+          "primary_skill": "review",
+          "minutes": 5,
+          "task": "记录"
+        }
+      ]
+    },
+    {
+      "day": "周二",
+      "total_minutes": 60,
+      "blocks": [
+        {
+          "primary_skill": "vocabulary_grammar",
+          "minutes": 10,
+          "task": "词汇与搭配"
+        },
+        {
+          "primary_skill": "writing",
+          "minutes": 50,
+          "task": "G类书信"
+        }
+      ]
+    },
+    {
+      "day": "周三",
+      "total_minutes": 60,
+      "blocks": [
+        {
+          "primary_skill": "vocabulary_grammar",
+          "minutes": 10,
+          "task": "词汇听辨"
+        },
+        {
+          "primary_skill": "listening",
+          "minutes": 45,
+          "task": "听力"
+        },
+        {
+          "primary_skill": "review",
+          "minutes": 5,
+          "task": "记录"
+        }
+      ]
+    },
+    {
+      "day": "周四",
+      "total_minutes": 60,
+      "blocks": [
+        {
+          "primary_skill": "vocabulary_grammar",
+          "minutes": 10,
+          "task": "词汇与语法提取"
+        },
+        {
+          "primary_skill": "writing",
+          "minutes": 45,
+          "task": "Task 2论证与段落"
+        },
+        {
+          "primary_skill": "review",
+          "minutes": 5,
+          "task": "记录"
+        }
+      ]
+    },
+    {
+      "day": "周五",
+      "total_minutes": 60,
+      "blocks": [
+        {
+          "primary_skill": "vocabulary_grammar",
+          "minutes": 10,
+          "task": "词汇与语块"
+        },
+        {
+          "primary_skill": "speaking",
+          "minutes": 45,
+          "task": "口语"
+        },
+        {
+          "primary_skill": "review",
+          "minutes": 5,
+          "task": "记录"
+        }
+      ]
+    },
+    {
+      "day": "周六",
+      "total_minutes": 150,
+      "blocks": [
+        {
+          "primary_skill": "vocabulary_grammar",
+          "minutes": 20,
+          "task": "词汇与语法"
+        },
+        {
+          "primary_skill": "listening",
+          "minutes": 60,
+          "task": "听力"
+        },
+        {
+          "primary_skill": "reading",
+          "minutes": 60,
+          "task": "阅读"
+        },
+        {
+          "primary_skill": "review",
+          "minutes": 10,
+          "task": "复盘"
+        }
+      ]
+    },
+    {
+      "day": "周日",
+      "total_minutes": 150,
+      "blocks": [
+        {
+          "primary_skill": "vocabulary_grammar",
+          "minutes": 15,
+          "task": "延迟词汇复测"
+        },
+        {
+          "primary_skill": "speaking",
+          "minutes": 50,
+          "task": "实际沟通口语"
+        },
+        {
+          "primary_skill": "writing",
+          "minutes": 55,
+          "task": "完整写作"
+        },
+        {
+          "primary_skill": "reading",
+          "minutes": 15,
+          "task": "阅读"
+        },
+        {
+          "primary_skill": "review",
+          "minutes": 15,
+          "task": "导出与复盘"
+        }
+      ]
+    }
+  ],
+  "primary_skill_totals": {
+    "vocabulary_grammar": 90,
+    "speaking": 135,
+    "review": 45,
+    "writing": 150,
+    "listening": 105,
+    "reading": 75
+  },
+  "poc_weeks": [
+    {
+      "week": 1,
+      "assessment_minutes": 240,
+      "training_minutes": 300,
+      "review_minutes": 60,
+      "total_minutes": 600
+    },
+    {
+      "week": 2,
+      "assessment_minutes": 45,
+      "training_minutes": 510,
+      "review_minutes": 45,
+      "total_minutes": 600
+    },
+    {
+      "week": 3,
+      "assessment_minutes": 45,
+      "training_minutes": 510,
+      "review_minutes": 45,
+      "total_minutes": 600
+    },
+    {
+      "week": 4,
+      "assessment_minutes": 240,
+      "training_minutes": 300,
+      "review_minutes": 60,
+      "total_minutes": 600
+    }
+  ],
+  "counting_rule": "每个时间块只计入一个主要类别；词汇复现不重复增加时长",
+  "adjustment_rule": "基线后优先调整一到两个重点，记录证据、时间预算及下次验证任务",
+  "current_app_status": "not_implemented",
+  "github_repository": {
+    "url": "https://github.com/whereisyourcar/english-learning-system",
+    "default_branch": "main",
+    "visibility": "public",
+    "connection": "github_connector",
+    "checked_date": "2026-12-02"
+  },
+  "assessment_modes": [
+    "baseline",
+    "practice",
+    "delayed_retest",
+    "stage_assessment"
+  ],
+  "data_policy": "保留原稿、录音、评分与计划版本；真实数据不放入代码仓库"
+}
