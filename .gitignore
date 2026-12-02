@@ -1,0 +1,22 @@
+# Local personal records and source course materials
+/local-data/
+/material-originals/
+/exported-backups/
+/private-config/
+
+# Local secrets; allow a future empty example configuration
+.env
+.env.*
+!.env.example
+
+# Build and runtime files
+node_modules/
+dist/
+build/
+.venv/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+
+# Keep JSON schemas, CSV material catalogs and synthetic examples trackable.
